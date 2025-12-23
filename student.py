@@ -1,0 +1,6 @@
+usn=input("Enter your USN ")
+name = input("Enter your name ")
+age = input("Enter your age ")
+print("Your USN is: ", usn)
+print("Your name is: ", name)
+print("Your age is: ", age)
